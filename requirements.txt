@@ -1,0 +1,15 @@
+numpy
+pandas
+matplotlib
+openpyxl
+
+# Nota: il progetto usa un motore di simulazione a eventi discreti scritto
+# internamente (engine.py) perché in fase di sviluppo non era disponibile
+# l'accesso alla rete per installare la libreria "simpy". Se nel tuo
+# ambiente hai accesso a internet, puoi comunque installare anche simpy:
+#
+#   pip install simpy
+#
+# Il codice in simulation.py è scritto con un'API molto simile a quella di
+# SimPy (env.timeout, resource.request/release) proprio per rendere
+# semplice, se lo si desidera, una futura migrazione al motore "ufficiale".
